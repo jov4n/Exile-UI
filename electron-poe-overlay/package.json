@@ -1,0 +1,24 @@
+{
+  "name": "electron-poe-overlay",
+  "version": "1.0.0",
+  "description": "A Path of Exile overlay",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "electron .",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "electron": "^39.0.0",
+    "fast-xml-parser": "^5.3.0",
+    "node-fetch": "^2.7.0",
+    "pako": "^2.1.0",
+    "robotjs": "^0.6.0"
+  },
+  "scripts": {
+    "start": "electron .",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
